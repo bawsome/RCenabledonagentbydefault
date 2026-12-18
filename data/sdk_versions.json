@@ -1,26 +1,26 @@
 [
   {
     "client": "datadog-api-client-go",
-    "version": "v2.27.0"
+    "version": "v2.69.0"
   },
   {
     "client": "datadog-api-client-java",
-    "version": "datadog-api-client-2.26.0"
+    "version": "datadog-api-client-2.64.0"
   },
   {
     "client": "datadog-api-client-python",
-    "version": "2.26.0"
+    "version": "2.64.0"
   },
   {
     "client": "datadog-api-client-ruby",
-    "version": "v2.24.0"
+    "version": "v2.63.0"
   },
   {
     "client": "datadog-api-client-typescript",
-    "version": "v1.26.0"
+    "version": "v1.66.0"
   },
   {
     "client": "integrations-core",
-    "version": "ddev-v9.1.0"
+    "version": "apw-assets-e442f7b60cd2e9ba7de52d0df2f59e9f3d928b7e"
   }
 ]
